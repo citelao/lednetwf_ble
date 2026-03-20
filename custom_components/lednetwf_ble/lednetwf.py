@@ -1,9 +1,9 @@
 import asyncio
 import importlib
 import pkgutil
-from homeassistant.components import bluetooth
-from homeassistant.exceptions import ConfigEntryNotReady
-from homeassistant.components.light import EFFECT_OFF
+# from homeassistant.components import bluetooth
+# from homeassistant.exceptions import ConfigEntryNotReady
+# from homeassistant.components.light import EFFECT_OFF
 from bleak.backends.device import BLEDevice
 from bleak.backends.service import BleakGATTCharacteristic, BleakGATTServiceCollection
 from bleak.exc import BleakDBusError
